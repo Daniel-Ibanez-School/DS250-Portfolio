@@ -376,7 +376,7 @@
     "href": "index.html#featured-coursework",
     "title": "Daniel Ibanez",
     "section": "Featured Coursework",
-    "text": "Featured Coursework\n\nData Cleaning & Wrangling: Standardized messy data, handled missing values, reshaped tables for reliable analysis. (See Data Cleansing)*\nExploratory Data Analysis: Investigated patterns across datasets and built clear visualizations to communicate key takeaways. (See Data Exploration and Story Telling)\nPredictive Machine Learning: Trained, evaluated, and tuned classification and regression models to predict outcomes and identify key feature drivers. (See Machine Learning)\nFull-Stack Data Workflows & Competitions: Built end-to-end data pipelines and tested predictive models in applied data science challenges. (See Full Stack and Competitions)"
+    "text": "Featured Coursework\n\nData Cleaning & Wrangling: Standardized messy data, handled missing values, reshaped tables for reliable analysis. (See Data Cleansing)\nExploratory Data Analysis: Investigated patterns across datasets and built clear visualizations to communicate key takeaways. (See Data Exploration and Story Telling)\nPredictive Machine Learning: Trained, evaluated, and tuned classification and regression models to predict outcomes and identify key feature drivers. (See Machine Learning)\nFull-Stack Data Workflows & Competitions: Built end-to-end data pipelines and tested predictive models in applied data science challenges. (See Full Stack and Competitions)"
   },
   {
     "objectID": "index.html#technical-toolkit",

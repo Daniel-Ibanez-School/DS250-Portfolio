@@ -14,7 +14,7 @@ website:
     left: "Daniel Ibanez 2026©"
     right: 
       - icon: linkedin
-        href: "www.linkedin.com/in/danielmibanez"
+        href: "https://www.linkedin.com/in/danielmibanez"
 
   navbar:
     background: primary
