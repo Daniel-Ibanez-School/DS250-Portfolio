@@ -300,9 +300,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "about me",
+    "title": "Daniel Ibanez",
     "section": "",
-    "text": "MarkDown Basics"
+    "text": "I am an undergraduate student at Brigham Young University-Idaho majoring in Financial Economics with a minor in Data Science. I enjoy combining economic reasoning with statistical modeling and data engineering to turn messy datasets into clear, practical answers.\nOutside of my coursework, I build personal analytics projects across sports and finance and explore everything from NHL shot location modeling and NFL player tracking metrics to financial statement analysis and company research."
   },
   {
     "objectID": "index.html#title-2-header",
@@ -363,5 +363,26 @@
       "Story Telling",
       "Project 3"
     ]
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Daniel Ibanez",
+    "section": "",
+    "text": "I am an undergraduate student at Brigham Young University-Idaho majoring in Financial Economics with a minor in Data Science. I enjoy combining economic reasoning with statistical modeling and data engineering to turn messy datasets into clear, practical answers.\nOutside of my coursework, I build personal analytics projects across sports and finance and explore everything from NHL shot location modeling and NFL player tracking metrics to financial statement analysis and company research."
+  },
+  {
+    "objectID": "index.html#featured-coursework",
+    "href": "index.html#featured-coursework",
+    "title": "Daniel Ibanez",
+    "section": "Featured Coursework",
+    "text": "Featured Coursework\n\nData Cleaning & Wrangling: Standardized messy data, handled missing values, reshaped tables for reliable analysis. (See Data Cleansing)*\nExploratory Data Analysis: Investigated patterns across datasets and built clear visualizations to communicate key takeaways. (See Data Exploration and Story Telling)\nPredictive Machine Learning: Trained, evaluated, and tuned classification and regression models to predict outcomes and identify key feature drivers. (See Machine Learning)\nFull-Stack Data Workflows & Competitions: Built end-to-end data pipelines and tested predictive models in applied data science challenges. (See Full Stack and Competitions)"
+  },
+  {
+    "objectID": "index.html#technical-toolkit",
+    "href": "index.html#technical-toolkit",
+    "title": "Daniel Ibanez",
+    "section": "Technical Toolkit",
+    "text": "Technical Toolkit\n\nLanguages: Python, R, SQL\nPython Libraries: Polars, NumPy, scikit-learn, XGBoost, lets-plot, matplotlib\nTools: MySQL, Microsoft Excel, Quarto, Git, VS Code\n\nView my full background on the My Resume page."
   }
 ]
