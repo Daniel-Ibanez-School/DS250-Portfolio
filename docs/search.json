@@ -33,9 +33,9 @@
   {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Daniel Ibanez’s CV",
+    "title": "Daniel Ibanez",
     "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "LinkedIn | GitHub"
   },
   {
     "objectID": "resume.html#currently",
@@ -47,9 +47,9 @@
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
-    "title": "Daniel Ibanez’s CV",
-    "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
+    "title": "Daniel Ibanez",
+    "section": "Education",
+    "text": "Education\nBrigham Young University-Idaho - Rexburg, ID B.S. in Financial Economics, Minor in Data Science\n\nHonors: 4.0 GPA Merit Scholarship"
   },
   {
     "objectID": "resume.html#awards",
@@ -384,5 +384,26 @@
     "title": "Daniel Ibanez",
     "section": "Technical Toolkit",
     "text": "Technical Toolkit\n\nLanguages: Python, R, SQL\nPython Libraries: Polars, NumPy, scikit-learn, XGBoost, lets-plot, matplotlib\nTools: MySQL, Microsoft Excel, Quarto, Git, VS Code\n\nView my full background on the My Resume page."
+  },
+  {
+    "objectID": "resume.html#technical-skills",
+    "href": "resume.html#technical-skills",
+    "title": "Daniel Ibanez",
+    "section": "Technical Skills",
+    "text": "Technical Skills\n\nProgramming Languages: Python, R, SQL\nPython Libraries: Polars, NumPy, scikit-learn, XGBoost, lets-plot, matplotlib\nDatabases & Tools: MySQL, Microsoft Excel, Quarto, Git, VS Code"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Daniel Ibanez",
+    "section": "Experience",
+    "text": "Experience\nJunior Sign Installer - Commercial Signage Installation | Toronto, Canada\n\nExecuted on site installation and removal of commercial signage across 10-15 project sites weekly.\nCollaborated with other installers to review job specifications, ensuring accurate placement and compliance.\nHandled site transport and staging for commercial signage materials and specialized equipment.\n\nNFL Big Data Bowl 2027: Beyond the 40 - Edge Rusher Speed Retention - Personal Project | Oct 2026 - Dec 2026\n\nIntegrated 10 Hz NFL Combine tracking data, tradtional Combine results, player information, and NFL outcomes to study defensive pass rushers performance.\nEngineered bend and explosiveness metrics, including entry speed, average bend speed, speed retention, trajectory curvature, and early acceleration across Combine Run the Hoop Drill attempts.\nDeveloped comparativfe models to test whether an edge rusher’s ability to retain speed while bending provides predictive value beyond traditional Combine metrics."
+  },
+  {
+    "objectID": "resume.html#leadership-service",
+    "href": "resume.html#leadership-service",
+    "title": "Daniel Ibanez",
+    "section": "Leadership & Service",
+    "text": "Leadership & Service\nThe Church of Jesus Christ of Latter-day Saints - Volunteer Representative | Sydney, Australia (Nov 2022- Oct 2024)\n\nEngaged withe 15-25 individuals daily, building strong interpersonal rapport and relationship management skills.\nLed and coordinated operational schedules for a 10 person team, tracking weekly performance metrics.\nTaught weekly English classes to 10-20 learners to build communication skills and language proficiency."
   }
 ]

@@ -1,87 +1,53 @@
 ---
 layout: cv
-title: Daniel Ibanez's CV
+title: "Daniel Ibanez"
+subtitle: "Financial Economics Major | Data Science Minor | Rexburg, ID" 
 ---
-# Daniel Ibanez
-Physicist, Mathematician, Cambridge professor.
 
-<div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
-</div>
+[LinkedIn](https://www.linkedin.com/in/danielmibanez) | [GitHub](https://github.com/daniel-ibanez-school)
 
-
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
-
+---
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+**Brigham Young University-Idaho** - *Rexburg, ID*
+**B.S. in Financial Economics**, Minor in Data Science
 
-`June 1661 - now`
-__Trinity College, Cambridge__
+* **Honors:** 4.0 GPA Merit Scholarship
 
-- Sizar
+---
 
-`1667 - death`
-__Trinity College, Cambridge__
+## Technical Skills
 
-- Fellow
+* **Programming Languages:** Python, R, SQL
+* **Python Libraries:** Polars, NumPy, scikit-learn, XGBoost, lets-plot, matplotlib
+* **Databases & Tools:** MySQL, Microsoft Excel, Quarto, Git, VS Code
 
+---
 
+## Experience
 
-## Awards
+**Junior Sign Installer** - *Commercial Signage Installation* | Toronto, Canada
 
-`2012`
-President, *Royal Society*, London, UK
+* Executed on site installation and removal of commercial signage across 10-15 project sites weekly.
+* Collaborated with other installers to review job specifications, ensuring accurate placement and compliance.
+* Handled site transport and staging for commercial signage materials and specialized equipment.
 
-Associate, *French Academy of Science*, Paris, France
+**NFL Big Data Bowl 2027: Beyond the 40 - Edge Rusher Speed Retention** - *Personal Project* | Oct 2026 - Dec 2026
 
+* Integrated 10 Hz NFL Combine tracking data, tradtional Combine results, player information, and NFL outcomes to study defensive pass rushers performance.
+* Engineered bend and explosiveness metrics, including entry speed, average bend speed, speed retention, trajectory curvature, and early acceleration across Combine Run the Hoop Drill attempts.
+* Developed comparativfe models to test whether an edge rusher's ability to retain speed while bending provides predictive value beyond traditional Combine metrics.
 
+---
 
-## Publications
+## Leadership & Service
 
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
+**The Church of Jesus Christ of Latter-day Saints** - *Volunteer Representative* | Sydney, Australia (Nov 2022- Oct 2024)
 
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
-
-
-## Occupation
-
-`1600`
-__Royal Mint__, London
-
-- Warden
-- Minted coins
-
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
-
+* Engaged withe 15-25 individuals daily, building strong interpersonal rapport and relationship management skills.
+* Led and coordinated operational schedules for a 10 person team, tracking weekly performance metrics.
+* Taught weekly English classes to 10-20 learners to build communication skills and language proficiency.
 
 
 <!-- ### Footer
