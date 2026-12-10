@@ -29,9 +29,9 @@ subtitle: "Financial Economics Major | Data Science Minor | Rexburg, ID"
 
 **NFL Big Data Bowl 2027: Beyond the 40 - Edge Rusher Speed Retention** - *Personal Project* | *Oct 2026 - Dec 2026*
 
-* Integrated 10 Hz NFL Combine tracking data, tradtional Combine results, player information, and NFL outcomes to study defensive pass rushers performance.
+* Integrated 10 Hz NFL Combine tracking data, traditional Combine results, player information, and NFL outcomes to study defensive pass rushers performance.
 * Engineered bend and explosiveness metrics, including entry speed, average bend speed, speed retention, trajectory curvature, and early acceleration across Combine Run the Hoop Drill attempts.
-* Developed comparativfe models to test whether an edge rusher's ability to retain speed while bending provides predictive value beyond traditional Combine metrics.
+* Developed comparative models to test whether an edge rusher's ability to retain speed while bending provides predictive value beyond traditional Combine metrics.
 
 **Junior Sign Installer** - *Commercial Signage Installation* | Toronto, Canada | *Nov 2024 - Aug 2025, Apr 2026 - Aug 2026*
 

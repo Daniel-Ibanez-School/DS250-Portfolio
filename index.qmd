@@ -14,9 +14,9 @@ Outside of my coursework, I build personal analytics projects across sports and 
 
 ## Featured Coursework
 
-* **Data Cleaning & Wrangling:** Standardized messy data, handled missing values, reshaped tables for reliable analysis. (See [Data Cleansing](data_cleansing.qmd))
-* **Exploratory Data Analysis:** Investigated patterns across datasets and built clear visualizations to communicate key takeaways. *(See [Data Exploration](data_exploration.qmd) and [Story Telling](story_telling.qmd))*
-* **Predictive Machine Learning:** Trained, evaluated, and tuned classification and regression models to predict outcomes and identify key feature drivers. *(See [Machine Learning](machine_learning.qmd))*
+* **Data Cleaning & Wrangling:** Standardized messy data, handled missing values, reshaped tables for reliable analysis. (See [Data Cleansing](cleansing.qmd))
+* **Exploratory Data Analysis:** Investigated patterns across datasets and built clear visualizations to communicate key takeaways. *(See [Data Exploration](exploration.qmd) and [Story Telling](story_telling.qmd))*
+* **Predictive Machine Learning:** Trained, evaluated, and tuned classification and regression models to predict outcomes and identify key feature drivers. *(See [Machine Learning](ml.qmd))*
 * **Full-Stack Data Workflows & Competitions:** Built end-to-end data pipelines and tested predictive models in applied data science challenges. *(See [Full Stack](full_stack.qmd) and [Competitions](competitions.qmd))*
 
 ---
@@ -27,4 +27,4 @@ Outside of my coursework, I build personal analytics projects across sports and 
 * **Python Libraries:** Polars, NumPy, scikit-learn, XGBoost, lets-plot, matplotlib
 * **Tools:** MySQL, Microsoft Excel, Quarto, Git, VS Code
 
-View my full background on the [My Resume](my_resume.qmd) page.
+View my full background on the [My Resume](resume.qmd) page.
